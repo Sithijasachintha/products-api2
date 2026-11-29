@@ -18,7 +18,6 @@ import java.time.LocalDate;
  */
 
 @RestController
-@RequestMapping("/products")
 public class HelloController {
 
     @GetMapping("/hello")
